@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trika": {
+      "command": "npx",
+      "args": ["-y", "trika-mcp@0.48.0"]
+    }
+  }
+}

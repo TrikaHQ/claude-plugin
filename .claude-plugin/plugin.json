@@ -1,0 +1,13 @@
+{
+  "name": "trika",
+  "displayName": "Trika",
+  "version": "0.1.2",
+  "description": "Deploy web apps to Trika from Claude, then manage their domains, environment variables, database, logs and traffic. Runs the trika-mcp server on your machine with your own Trika account.",
+  "author": {
+    "name": "MRTSoft",
+    "url": "https://trika.sh"
+  },
+  "homepage": "https://trika.sh/en/docs/agents",
+  "license": "MIT",
+  "keywords": ["deploy", "hosting", "nextjs", "vite", "database", "domains"]
+}
